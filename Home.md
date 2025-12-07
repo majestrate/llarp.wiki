@@ -3,8 +3,7 @@
 
 Follow the installation guide: [here](https://github.com/majestrate/llarp/blob/stable/docs/install.md)
 
-We have a client troubleshooting guide: [here](https://github.com/majestrate/llarp/wiki/client_troubleshooting) (todo: set this page up)
-
+We have a client troubleshooting guide: [here](https://github.com/majestrate/llarp/wiki/Client-Troubleshooting)
 
 ## Community Resources
 
