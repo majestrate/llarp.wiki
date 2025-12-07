@@ -8,4 +8,4 @@ We have a client troubleshooting guide: [here](https://github.com/majestrate/lla
 
 ## Community Resources
 
-LLARP contains an in network wiki for community resources [here](http://dw68y1xhptqbhcm5s8aaaip6dbopykagig5q5u1za4c7pzxto77y.loki/wiki/), it is curated by the main developer of the project.
+LLARP contains an in network wiki for community resources [here](http://dw68y1xhptqbhcm5s8aaaip6dbopykagig5q5u1za4c7pzxto77y.loki/wiki/) (link requires client to be set up and configured correctly), it is curated by the main developer of the project.
